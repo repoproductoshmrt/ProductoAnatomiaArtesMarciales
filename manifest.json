@@ -1,0 +1,146 @@
+[
+ {
+  "n": 0,
+  "modulo": "Bienvenida",
+  "clase": "Bienvenida",
+  "pestana": "Principal",
+  "paginas": 4,
+  "archivo": "00 - Bienvenida.pdf",
+  "mb": 0.45
+ },
+ {
+  "n": 1,
+  "modulo": "La guía · Por dónde empezar",
+  "clase": "Por dónde empezar",
+  "pestana": "Principal",
+  "paginas": 4,
+  "archivo": "01 - Guia - Inicio.pdf",
+  "mb": 0.32
+ },
+ {
+  "n": 2,
+  "modulo": "Cap. 1 · La base del cuerpo",
+  "clase": "La base del cuerpo",
+  "pestana": "Principal",
+  "paginas": 7,
+  "archivo": "02 - Cap 1 - La base del cuerpo.pdf",
+  "mb": 0.97
+ },
+ {
+  "n": 3,
+  "modulo": "Cap. 2 · Posturas",
+  "clase": "Posturas",
+  "pestana": "Principal",
+  "paginas": 25,
+  "archivo": "03 - Cap 2 - Posturas.pdf",
+  "mb": 0.95
+ },
+ {
+  "n": 4,
+  "modulo": "Cap. 3 · Golpes de mano",
+  "clase": "Golpes de mano",
+  "pestana": "Principal",
+  "paginas": 22,
+  "archivo": "04 - Cap 3 - Golpes de mano.pdf",
+  "mb": 0.93
+ },
+ {
+  "n": 5,
+  "modulo": "Cap. 4 · Bloqueos",
+  "clase": "Bloqueos",
+  "pestana": "Principal",
+  "paginas": 19,
+  "archivo": "05 - Cap 4 - Bloqueos.pdf",
+  "mb": 0.84
+ },
+ {
+  "n": 6,
+  "modulo": "Cap. 5 · Patadas",
+  "clase": "Patadas",
+  "pestana": "Principal",
+  "paginas": 31,
+  "archivo": "06 - Cap 5 - Patadas.pdf",
+  "mb": 1.09
+ },
+ {
+  "n": 7,
+  "modulo": "Cap. 6 · Giros y saltos",
+  "clase": "Giros y saltos",
+  "pestana": "Principal",
+  "paginas": 19,
+  "archivo": "07 - Cap 6 - Giros y saltos.pdf",
+  "mb": 0.77
+ },
+ {
+  "n": 8,
+  "modulo": "Cap. 7 · Poomsae: cambios de dirección y equilibrio",
+  "clase": "Poomsae: cambios de dirección y equilibrio",
+  "pestana": "Principal",
+  "paginas": 10,
+  "archivo": "08 - Cap 7 - Poomsae.pdf",
+  "mb": 0.49
+ },
+ {
+  "n": 9,
+  "modulo": "Cap. 8 · Alumnos en crecimiento",
+  "clase": "Alumnos en crecimiento",
+  "pestana": "Principal",
+  "paginas": 3,
+  "archivo": "09 - Cap 8 - Alumnos en crecimiento.pdf",
+  "mb": 0.24
+ },
+ {
+  "n": 10,
+  "modulo": "Felicitaciones: ¡lo lograste!",
+  "clase": "Tu cierre: ¡lo lograste!",
+  "pestana": "Principal",
+  "paginas": 3,
+  "archivo": "10 - Felicitaciones.pdf",
+  "mb": 0.52
+ },
+ {
+  "n": 11,
+  "modulo": "Bono 1 · La tabla de correcciones del entrenamiento",
+  "clase": "La tabla de correcciones del entrenamiento",
+  "pestana": "Adicional",
+  "paginas": 6,
+  "archivo": "11 - Bono 1 - La tabla de correcciones del entrenamiento.pdf",
+  "mb": 0.66
+ },
+ {
+  "n": 12,
+  "modulo": "Bono 2 · Lesiones en el taekwondo y cuándo derivar al médico",
+  "clase": "Lesiones en el taekwondo y cuándo derivar al médico",
+  "pestana": "Adicional",
+  "paginas": 9,
+  "archivo": "12 - Bono 2 - Lesiones en el taekwondo y cuando derivar al medico.pdf",
+  "mb": 0.55
+ },
+ {
+  "n": 13,
+  "modulo": "Bono 3 · Alumnos en crecimiento",
+  "clase": "Alumnos en crecimiento",
+  "pestana": "Adicional",
+  "paginas": 6,
+  "archivo": "13 - Bono 3 - Alumnos en crecimiento.pdf",
+  "mb": 0.33
+ },
+ {
+  "n": 14,
+  "modulo": "Bono 4 · La clase de taekwondo lista: 12 sesiones",
+  "clase": "La clase de taekwondo lista: 12 sesiones",
+  "pestana": "Adicional",
+  "paginas": 14,
+  "archivo": "14 - Bono 4 - La clase de taekwondo lista 12 sesiones.pdf",
+  "mb": 0.41
+ },
+ {
+  "n": 15,
+  "modulo": "Bono 5 · El kit del instructor",
+  "clase": "El kit del instructor",
+  "pestana": "Adicional",
+  "paginas": 9,
+  "archivo": "15 - Bono 5 - El kit del instructor.pdf",
+  "mb": 0.34
+ }
+]
