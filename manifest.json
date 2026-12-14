@@ -142,5 +142,14 @@
   "paginas": 9,
   "archivo": "15 - Bono 5 - El kit del instructor.pdf",
   "mb": 0.34
+ },
+ {
+  "n": 16,
+  "modulo": "Bienvenida: tu pedido está confirmado",
+  "clase": "Tu pedido está confirmado",
+  "pestana": "AM02-AM05",
+  "paginas": 1,
+  "archivo": "16 - Nota de Compra.pdf",
+  "mb": 0.04
  }
 ]
