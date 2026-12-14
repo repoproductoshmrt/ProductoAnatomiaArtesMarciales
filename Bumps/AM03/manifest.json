@@ -1,0 +1,51 @@
+[
+ {
+  "n": 0,
+  "archivo": "00 - Bienvenida.pdf",
+  "modulo": "Bienvenida",
+  "paginas": 4,
+  "mb": 0.51
+ },
+ {
+  "n": 1,
+  "archivo": "01 - Hasta donde llegar.pdf",
+  "modulo": "Hasta dónde llegar",
+  "paginas": 4,
+  "mb": 0.45
+ },
+ {
+  "n": 2,
+  "archivo": "02 - Split y patada alta desde la anatomia.pdf",
+  "modulo": "Split y patada alta desde la anatomía",
+  "paginas": 5,
+  "mb": 0.56
+ },
+ {
+  "n": 3,
+  "archivo": "03 - Los 20 estiramientos.pdf",
+  "modulo": "Los 20 estiramientos con su corrección",
+  "paginas": 21,
+  "mb": 1.87
+ },
+ {
+  "n": 4,
+  "archivo": "04 - Las 8 rutinas.pdf",
+  "modulo": "Las 8 rutinas por nivel",
+  "paginas": 9,
+  "mb": 1.02
+ },
+ {
+  "n": 5,
+  "archivo": "05 - Senales para parar y registro.pdf",
+  "modulo": "Señales para parar y registro",
+  "paginas": 3,
+  "mb": 0.21
+ },
+ {
+  "n": 6,
+  "archivo": "06 - Felicitaciones.pdf",
+  "modulo": "Felicitaciones: ¡lo lograste!",
+  "paginas": 3,
+  "mb": 0.55
+ }
+]

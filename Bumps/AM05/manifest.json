@@ -1,0 +1,51 @@
+[
+ {
+  "n": 0,
+  "archivo": "00 - Bienvenida.pdf",
+  "modulo": "Bienvenida",
+  "paginas": 4,
+  "mb": 0.5
+ },
+ {
+  "n": 1,
+  "archivo": "01 - Que cambia en el cuerpo adulto.pdf",
+  "modulo": "Qué cambia en el cuerpo adulto",
+  "paginas": 4,
+  "mb": 0.33
+ },
+ {
+  "n": 2,
+  "archivo": "02 - Patadas y posturas adaptadas.pdf",
+  "modulo": "Patadas y posturas adaptadas",
+  "paginas": 13,
+  "mb": 1.23
+ },
+ {
+  "n": 3,
+  "archivo": "03 - Los primeros 3 meses.pdf",
+  "modulo": "Los primeros 3 meses, paso a paso",
+  "paginas": 4,
+  "mb": 0.35
+ },
+ {
+  "n": 4,
+  "archivo": "04 - Las 12 clases de 60 minutos.pdf",
+  "modulo": "12 clases listas de 60 minutos",
+  "paginas": 13,
+  "mb": 0.76
+ },
+ {
+  "n": 5,
+  "archivo": "05 - Senales para derivar y registro.pdf",
+  "modulo": "Señales para derivar y registro",
+  "paginas": 4,
+  "mb": 0.21
+ },
+ {
+  "n": 6,
+  "archivo": "06 - Felicitaciones.pdf",
+  "modulo": "Felicitaciones: ¡lo lograste!",
+  "paginas": 3,
+  "mb": 0.55
+ }
+]

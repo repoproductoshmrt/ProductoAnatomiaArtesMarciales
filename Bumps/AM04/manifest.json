@@ -1,0 +1,44 @@
+[
+ {
+  "n": 0,
+  "archivo": "00 - Bienvenida.pdf",
+  "modulo": "Bienvenida",
+  "paginas": 4,
+  "mb": 0.57
+ },
+ {
+  "n": 1,
+  "archivo": "01 - Que puede hacer su cuerpo.pdf",
+  "modulo": "Qué puede hacer su cuerpo a esta edad",
+  "paginas": 5,
+  "mb": 0.37
+ },
+ {
+  "n": 2,
+  "archivo": "02 - Los 20 juegos.pdf",
+  "modulo": "20 juegos con objetivo técnico",
+  "paginas": 21,
+  "mb": 2.32
+ },
+ {
+  "n": 3,
+  "archivo": "03 - Las 12 clases de 45 minutos.pdf",
+  "modulo": "12 clases listas de 45 minutos",
+  "paginas": 13,
+  "mb": 1.2
+ },
+ {
+  "n": 4,
+  "archivo": "04 - Familias seguridad y registro.pdf",
+  "modulo": "Familias, seguridad y registro",
+  "paginas": 4,
+  "mb": 0.22
+ },
+ {
+  "n": 5,
+  "archivo": "05 - Felicitaciones.pdf",
+  "modulo": "Felicitaciones: ¡lo lograste!",
+  "paginas": 3,
+  "mb": 0.66
+ }
+]
